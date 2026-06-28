@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pdfplumber
+pymupdf
+rapidfuzz
+openpyxl
+hypothesis
+pytest
+scipy
+shapely
+google-genai
+python-dotenv

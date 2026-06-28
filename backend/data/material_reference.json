@@ -1,0 +1,135 @@
+[
+  {
+    "edm": "EDM0001000",
+    "base_material": "Low carbon Steel / Structural Steel",
+    "materials": ["S275J2H"],
+    "finish": ["BLACKODISING", "PAINTING"],
+    "heat": null
+  },
+  {
+    "edm": "EDM0001005",
+    "base_material": "Low carbon Steel / Structural Steel",
+    "materials": ["S275JR"],
+    "finish": ["BLACKODISING", "PAINTING"],
+    "heat": null
+  },
+  {
+    "edm": "EDM0003007",
+    "base_material": "Low carbon Steel / Structural Steel",
+    "materials": ["S355J0", "1.0553"],
+    "finish": ["BLACKODISING", "PAINTING"],
+    "heat": null
+  },
+  {
+    "edm": "EDM000136",
+    "base_material": "Steel For Machine Structural Use",
+    "materials": ["EN8", "80M40", "SM45C"],
+    "finish": ["BLACKODISING"],
+    "heat": "60-70"
+  },
+  {
+    "edm": "EDM000315",
+    "base_material": "Alloy Steel for Quenching and Tempering",
+    "materials": ["EN24", "81M40", "34CrNiMo6+QT"],
+    "finish": ["BLACKODISING"],
+    "heat": "80-100"
+  },
+  {
+    "edm": "EDM000203",
+    "base_material": "Case hardened Steel",
+    "materials": ["EN36", "15NiCr13"],
+    "finish": ["BLACKODISING"],
+    "heat": "55-85"
+  },
+  {
+    "edm": "EDM000005",
+    "base_material": "Stainless Steel",
+    "materials": ["SS304", "X5CrNi18-10"],
+    "finish": ["POLISHED / NATURAL", "POLISHED", "NATURAL"],
+    "heat": null
+  },
+  {
+    "edm": "EDM000027",
+    "base_material": "Stainless Steel - Spring Steel",
+    "materials": ["SS302"],
+    "finish": ["NATURAL"],
+    "heat": null
+  },
+  {
+    "edm": "EDM0000600",
+    "base_material": "Medium Strength Aluminum",
+    "materials": ["AlSiMgMn T651", "EN AW6082-T651"],
+    "finish": ["CLEAR ANODISED"],
+    "heat": null
+  },
+  {
+    "edm": "EDM0000610",
+    "base_material": "High Strength Aluminum",
+    "materials": ["AlZnMgCu1.5", "EN AW7075-T6"],
+    "finish": ["CLEAR ANODISED"],
+    "heat": null
+  },
+  {
+    "edm": "EDM002346",
+    "base_material": "Polymer",
+    "materials": ["NYLON 6"],
+    "finish": ["NATURAL"],
+    "heat": null
+  },
+  {
+    "edm": "EDM002210",
+    "base_material": "Plastic - Polyethylene",
+    "materials": ["UHMW PE 1000"],
+    "finish": ["NATURAL"],
+    "heat": null
+  },
+  {
+    "edm": "EDM002230",
+    "base_material": "Plastic - Polyoxymethylene",
+    "materials": ["ACETAL", "POM-C"],
+    "finish": ["NATURAL"],
+    "heat": null
+  },
+  {
+    "edm": "EDM002205",
+    "base_material": "Plastic - Polyoxymethylene",
+    "materials": ["DERLIN", "POM-H"],
+    "finish": ["NATURAL"],
+    "heat": null
+  },
+  {
+    "edm": "EDM002213",
+    "base_material": "High Thermal Resistance Plastic",
+    "materials": ["VIRGIN PTFE"],
+    "finish": ["NATURAL"],
+    "heat": null
+  },
+  {
+    "edm": "EDM002207",
+    "base_material": "High Thermal Resistance Plastic",
+    "materials": ["PEEK"],
+    "finish": ["NATURAL"],
+    "heat": null
+  },
+  {
+    "edm": "EDM0000700",
+    "base_material": "Copper",
+    "materials": ["COPPER CW004A"],
+    "finish": ["NATURAL"],
+    "heat": null
+  },
+  {
+    "edm": "EDM0000800",
+    "base_material": "Brass",
+    "materials": ["BRASS CW614N"],
+    "finish": ["NATURAL"],
+    "heat": null
+  },
+  {
+    "edm": "EDM002001",
+    "base_material": "Rubber",
+    "materials": ["NEOPRENE"],
+    "finish": ["NATURAL"],
+    "heat": null
+  }
+]
